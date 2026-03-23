@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Caveat:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Architects Daughter", cursive, sans-serif;
+  --font-hand: "Caveat", cursive, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#fdfaf3] text-[#333] antialiased;
+    background-image: 
+      linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
+    background-size: 30px 30px;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .sketch-border {
+    border: 2px solid #333;
+    border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+  }
+  
+  .sketch-shadow {
+    box-shadow: 5px 5px 0px rgba(0,0,0,0.1);
+  }
+
+  .paper-texture {
+    background-color: #fff;
+    background-image: url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+  }
+}
+
+.hand-drawn-path {
+  stroke-dasharray: 10 5;
+  filter: url(#pencilTexture);
+}
